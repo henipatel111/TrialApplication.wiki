@@ -1,4 +1,4 @@
-# Steps to add youtube API to the project
+# Steps to add YouTube API to the project
 1.  Sign in to the [Google Developer Console](https://console.developers.google.com).
 1.  Create a new Project.
 1.  Select **YouTube Data API** from Library > YouTube APIs.
