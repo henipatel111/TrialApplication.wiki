@@ -24,10 +24,12 @@
 1. Extract that Bundle and from that directory copy the `YouTubeAndroidPlayerApi.jar `file.
 1. Put that jar file into your MyApplication > app > libs directory.
 1. Now make sure that in your build.gradle file below dependency is there:
-   `dependencies {
+   ```
+   dependencies { 
     compile fileTree(dir: 'libs', include: ['*.jar'])
-    //... other dependencies
-}`
+   //... other dependencies
+   }
+   ```
 1. Now `Sync` the project.
 
 Now your project is ready to use YouTube API.
