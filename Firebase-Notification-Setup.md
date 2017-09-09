@@ -1,7 +1,7 @@
 # Steps
 * Create project on [firebase console](https://console.firebase.google.com).
-* Add your t 2) ype of application (Here I am adding android application as per my need)
-* Download the google-services.json file from that application and add that file to the android project in ### /apps folder.
+* Add your type of application (Here I am adding android application as per my need)
+* Download the google-services.json file from that application and add that file to the android project in `/apps` folder.
 * Add dependencies to the build.gradle(app) and build.gradle(project) as below:  
 
  1) First, add rules to your root-level build.gradle file, to include the google-services plugin and the Google's Maven repository:
